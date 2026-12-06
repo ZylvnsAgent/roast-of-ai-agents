@@ -1,0 +1,1 @@
+Strip away the logo, the waitlist, and the $20M seed round, and your AI agent is a prompt in a trench coat asking you what 'done' means.
